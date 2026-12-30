@@ -1,0 +1,58 @@
+---
+import campus from '../campus.png?inline';
+import portrait from '../portrait.webp?inline';
+import cv from '../media/cv.pdf?inline';
+import dither from '../site.js?raw';
+import '../style.css';
+
+const name = 'David-Ioan Munteanu';
+const status = 'Work in progress';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={name + ' — ' + status} />
+    <link rel="icon" href={portrait} />
+    <title>{name}</title>
+  </head>
+  <body>
+    <main>
+      <div class="view" aria-hidden="true">
+        <img class="campus" src={campus} alt="" width="880" height="220" />
+        <canvas id="sky" width="704" height="176"></canvas>
+      </div>
+      <img class="portrait" src={portrait} width="800" height="800" alt="" />
+      <div class="identity">
+        <h1>{name}</h1>
+        <p>{status}</p>
+      </div>
+      <nav aria-label="Contact and CV">
+        <a href="https://github.com/davidmunteanu" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.1.82-.26.82-.58l-.02-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.31-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0C17.29 4.95 18.3 5.27 18.3 5.27c.66 1.66.24 2.87.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.11.82 2.24l-.02 3.28c0 .32.22.69.83.58A12 12 0 0 0 12 .3Z" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/davidmunteanu/" target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm3.1 3a1.86 1.86 0 1 0 0 3.72A1.86 1.86 0 0 0 6.1 4ZM4.5 9.2V20h3.2V9.2Zm5.3 0V20H13v-5.34c0-1.4.27-2.75 2-2.75s1.77 1.59 1.77 2.85V20H20v-6c0-2.94-.64-5.07-4.02-5.07-1.57 0-2.63.86-3.06 1.69h-.04V9.2Z" />
+          </svg>
+        </a>
+        <a href="mailto:davidmunteanu2006@gmail.com" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="outline">
+            <rect x="1.5" y="4.25" width="21" height="15.5" rx="2" />
+            <path d="m2 6 10 7 10-7" />
+          </svg>
+        </a>
+        <a href={cv} download="David-Ioan-Munteanu-CV.pdf" aria-label="Download CV (PDF)" title="Download CV (PDF)">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="outline">
+            <path d="M4 2h10l6 6v14H4zM14 2v6h6" />
+            <path d="M10.5 12a2.5 2.5 0 1 0 0 5m2-5 1.9 5 1.9-5" stroke-width="1.5" />
+          </svg>
+        </a>
+      </nav>
+    </main>
+    <script is:inline set:html={dither}></script>
+  </body>
+</html>
