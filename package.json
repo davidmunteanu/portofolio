@@ -5,7 +5,6 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "postbuild": "node -e \"require('node:fs').copyFileSync('dist/index.html', 'index.html')\"",
     "preview": "astro preview",
     "test": "npm run build && node tests/site.mjs"
   },

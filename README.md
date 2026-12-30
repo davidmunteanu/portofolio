@@ -6,4 +6,4 @@ Run `npm ci` and `npm run dev` for local development. Run `npm run build` for th
 
 Run `npm test` to build and check the page with Chrome. Set `CHROME_PATH` to use another Chromium executable.
 
-Cloudflare Pages publishes the repository root from `main`. Run `npm test` after edits and commit the regenerated root `index.html` alongside the source.
+Cloudflare Workers builds and deploys `./dist` via `wrangler.jsonc` (`npx wrangler deploy`).
